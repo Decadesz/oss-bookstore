@@ -11,7 +11,7 @@ try {
     exit('Kiểm tra cấu hình MySQL và bảng book.');
 }
 ?>
-<h1>Bookstore - DH52301362 - V2</h1>
+<h1>Bookstore - DH52301362 - V3</h1>
 <ul>
 <?php foreach ($books as $book): ?>
     <li><?= htmlspecialchars($book['book_name'], ENT_QUOTES, 'UTF-8') ?></li>
